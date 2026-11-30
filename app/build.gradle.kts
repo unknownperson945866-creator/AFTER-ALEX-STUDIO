@@ -5,7 +5,7 @@ plugins {
 }
 android {
     namespace = "com.alex.afteralexstudio"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.alex.afteralexstudio"
         minSdk = 26
